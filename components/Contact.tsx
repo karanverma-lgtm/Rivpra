@@ -88,7 +88,7 @@ const contactInfo: ContactInfoItem[] = [
         </div>
         <div>
           <span className="text-slate-400 font-normal">Email:</span>{" "}
-          <a href="mailto:sujata@rivpraformulation.com" className="hover:text-[#1fb8e5] transition-colors">sujata@rivpraformulation.com</a>
+          <a href="mailto:purchase@rivpraformulation.com" className="hover:text-[#1fb8e5] transition-colors">purchase@rivpraformulation.com</a>
         </div>
       </div>
     ),
